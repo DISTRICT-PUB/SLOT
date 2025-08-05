@@ -1,0 +1,1 @@
+// Logica JS aggiornata con premi, rulli e animazioni
